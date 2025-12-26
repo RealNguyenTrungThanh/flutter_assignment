@@ -1,0 +1,32 @@
+[
+  {
+    "itemCode": "A1000",
+    "name": "iPhone 15",
+    "price": 1200.0,
+    "currency": "USD"
+  },
+  {
+    "itemCode": "A1001",
+    "name": "iPhone 16",
+    "price": 1500.0,
+    "currency": "USD"
+  },
+  {
+    "itemCode": "S2000",
+    "name": "Samsung S24",
+    "price": 1100.0,
+    "currency": "USD"
+  },
+  {
+    "itemCode": "P3000",
+    "name": "Google Pixel 9",
+    "price": 1050.0,
+    "currency": "USD"
+  },
+  {
+    "itemCode": "36",
+    "name": "Nem Chua",
+    "price": 3000.0,
+    "currency": "USD"
+  }
+]
